@@ -1,0 +1,26 @@
+# Teaching package environment (tested on Python 3.11).
+# LangChain / LangGraph pins are identical to the official repository's requirements.txt
+# (benman1/generative_ai_with_langchain, branch second_edition).
+langchain-core==0.3.63
+langchain==0.3.17
+langchain-community==0.3.16
+langgraph==0.3.34
+langgraph-prebuilt==0.1.8      # resolved by langgraph 0.3.34 in testing; pinned for reproducibility
+langgraph-checkpoint==2.1.2    # idem
+langchain-openai==0.3.19
+
+# Deliberate deviation from the repository pin (2.0.0, which depends on the deprecated
+# google-generativeai 0.7 SDK): 2.1.5 is the newest release compatible with langchain-core 0.3.63.
+langchain-google-genai==2.1.5
+
+# Tools and data used in Chapters 5-6 (same pins as the repository)
+duckduckgo_search==8.0.4
+arxiv==2.1.3
+wikipedia==1.4.0
+datasets==3.4.0
+numexpr>=2.10
+langchain-experimental==0.3.4  # only for the optional Python REPL cells of the original notebooks
+
+# Notebook tooling
+jupyter==1.1.1
+grandalf==0.8                  # text drawings of graphs when mermaid.ink is unreachable

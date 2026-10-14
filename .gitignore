@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+_Generative_AI_with_LangChain _chap_05_06.pdf
